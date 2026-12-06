@@ -1,0 +1,7 @@
+.venv/
+data/*
+!data/.gitkeep
+*.db
+.ipynb_checkpoints/
+__pycache__/
+EXPLICATII_RO.md
